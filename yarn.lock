@@ -1917,10 +1917,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"async-lock@npm:^1.1.0":
-  version: 1.3.1
-  resolution: "async-lock@npm:1.3.1"
-  checksum: b11aca6d74431a42f9a3010ce7e55ac18c208f389433f55c07249ccd69dc63bc77fade28957d2d36212811d80b9c067a010341fb1e3d6a819b4fb74a122c4c27
+"async-lock@npm:^1.4.1":
+  version: 1.5.0
+  resolution: "async-lock@npm:1.5.0"
+  checksum: 42437dd7e79e30eb7e45ef6af87b19074a4f495426f96597d9cc198e259bc9392e50da1035e7cecdd48cf411a60937ee948768aeb7f42bf5eb3c5269fa969619
   languageName: node
   linkType: hard
 
@@ -4055,10 +4055,10 @@ __metadata:
   linkType: hard
 
 "isomorphic-git@npm:^1.8.0":
-  version: 1.17.0
-  resolution: "isomorphic-git@npm:1.17.0"
+  version: 1.45.7
+  resolution: "isomorphic-git@npm:1.45.7"
   dependencies:
-    async-lock: ^1.1.0
+    async-lock: ^1.4.1
     clean-git-ref: ^2.0.1
     crc-32: ^1.2.0
     diff3: 0.0.3
@@ -4066,12 +4066,10 @@ __metadata:
     minimisted: ^2.0.0
     pako: ^1.0.10
     pify: ^4.0.1
-    readable-stream: ^3.4.0
-    sha.js: ^2.4.9
     simple-get: ^4.0.1
   bin:
     isogit: cli.cjs
-  checksum: 5b63f88203d56c076e9b7fd1ae59b64a9e9918277967e7894e7f11e0af3106daa862c9004127450fbad3e93f25f48c115dec9a972efba8bfb632cdfe0b88fdf0
+  checksum: d272985d9906ed393721ebff6580b1f08b5f36880e6aa5606453f7a069944a673f35431c62eb1b6e8a20e2fba4797d3c9ad814277f34b697dddfce0055629235
   languageName: node
   linkType: hard
 
@@ -5861,7 +5859,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"readable-stream@npm:^3.4.0, readable-stream@npm:^3.6.0":
+"readable-stream@npm:^3.6.0":
   version: 3.6.0
   resolution: "readable-stream@npm:3.6.0"
   dependencies:
@@ -6147,18 +6145,6 @@ __metadata:
   version: 2.0.0
   resolution: "set-blocking@npm:2.0.0"
   checksum: 6e65a05f7cf7ebdf8b7c75b101e18c0b7e3dff4940d480efed8aad3a36a4005140b660fa1d804cb8bce911cac290441dc728084a30504d3516ac2ff7ad607b02
-  languageName: node
-  linkType: hard
-
-"sha.js@npm:^2.4.9":
-  version: 2.4.11
-  resolution: "sha.js@npm:2.4.11"
-  dependencies:
-    inherits: ^2.0.1
-    safe-buffer: ^5.0.1
-  bin:
-    sha.js: ./bin.js
-  checksum: ebd3f59d4b799000699097dadb831c8e3da3eb579144fd7eb7a19484cbcbb7aca3c68ba2bb362242eb09e33217de3b4ea56e4678184c334323eca24a58e3ad07
   languageName: node
   linkType: hard
 
